@@ -9,10 +9,10 @@ Todas as soluções foram escritas em **C**.
 Cada prática fica em uma pasta própria, com os enunciados no `README.md` da pasta e um arquivo `.c` por exercício.
 
 ```
-algoritmos-e-programacao/
+ufrgs-algoritmos-e-programacao-c/
 ├── pratica01/
 │   ├── README.md
-│   └── ...
+│   └── olamundo.c
 ├── pratica02/
 │   ├── README.md
 │   ├── pratica2.1.c
