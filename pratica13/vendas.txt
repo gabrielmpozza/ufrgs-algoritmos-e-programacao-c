@@ -1,0 +1,10 @@
+Teclado Mecanico;189.90;2
+Mouse Optico;35.00;2
+Monitor LED;899.90;1
+Cabo USB;15.50;4
+Suporte Notebook;75.00;3
+Pen Drive;25.00;4
+Fone de Ouvido;49.90;2
+Webcam HD;120.00;2
+Mouse Pad;19.90;3
+Hub USB;45.50;5
